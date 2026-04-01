@@ -1,0 +1,740 @@
+.hero-section {
+  padding: 2.4rem 0 3rem;
+  min-height: calc(100vh - 4.375rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-content,
+.about-grid,
+.contact-grid,
+.project-detail-hero,
+.detail-grid {
+  display: grid;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.hero-content > *,
+.about-grid > *,
+.contact-grid > *,
+.project-detail-hero > * {
+  min-width: 0;
+}
+
+.hero-content,
+.about-grid,
+.contact-grid,
+.project-detail-hero {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.hero-name {
+  font-size: clamp(3.5rem, 9vw, 6.4rem);
+  margin: 1.35rem 0 0.95rem;
+  display: grid;
+  line-height: 1.02;
+  color: #111827;
+}
+
+.hero-name-line {
+  display: inline-block;
+}
+
+.hero-rotator {
+  display: flex;
+  align-items: center;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  min-height: 2.2rem;
+}
+
+.hero-rotator strong {
+  color: var(--accent-secondary);
+}
+
+.typed-role {
+  display: inline-flex;
+  align-items: center;
+}
+
+.typed-caret {
+  width: 0.125rem;
+  height: 1.15em;
+  margin-left: 0.3rem;
+  background: var(--accent-primary);
+  animation: blink-caret 0.75s steps(1) infinite;
+}
+
+.hero-description {
+  max-width: 35rem;
+  font-size: 1.02rem;
+  margin-top: 0.4rem;
+  line-height: 1.82;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+.hero-panel {
+  padding: 2.2rem;
+  min-height: 100%;
+  display: grid;
+  align-content: space-between;
+  background:
+    linear-gradient(145deg, rgba(30, 41, 59, 0.98), rgba(15, 23, 42, 0.96)),
+    linear-gradient(135deg, rgba(255, 122, 89, 0.08), rgba(79, 70, 229, 0.08));
+  color: #f8fafc;
+}
+
+.hero-panel-intro h3 {
+  margin: 0.3rem 0 0.9rem;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  line-height: 1.2;
+}
+
+.hero-panel-intro p {
+  color: rgba(241, 245, 249, 0.72);
+  line-height: 1.8;
+}
+
+.hero-panel-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.hero-panel-item {
+  padding: 1.15rem 1.2rem;
+  border-radius: 1.125rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.about-grid > *,
+.hero-content > *,
+.contact-grid > *,
+.project-detail-hero > * {
+  height: 100%;
+}
+
+.hero-panel-item small {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: rgba(241, 245, 249, 0.65);
+}
+
+.hero-panel-item strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.story-panel {
+  padding: 2.1rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.stat-card {
+  padding: 1.65rem;
+  min-height: 11.25rem;
+}
+
+.stat-card strong {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  display: inline-block;
+}
+
+.stat-card span {
+  color: var(--accent-primary);
+  margin-left: 0.1rem;
+}
+
+.skills-grid,
+.education-grid,
+.achievement-grid {
+  grid-template-columns: repeat(12, 1fr);
+}
+
+.skill-card,
+.education-card,
+.achievement-card {
+  grid-column: span 4;
+  padding: 1.75rem;
+}
+
+.skill-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.skill-card-header span,
+.achievement-icon {
+  width: 3rem;
+  height: 3rem;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255, 122, 89, 0.12), rgba(79, 70, 229, 0.12));
+  color: var(--accent-primary);
+}
+
+.timeline {
+  position: relative;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 14px;
+  top: 0;
+  bottom: 0;
+  width: 0.125rem;
+  background: linear-gradient(180deg, rgba(255, 122, 89, 0.4), rgba(79, 70, 229, 0.22));
+}
+
+.timeline-card {
+  position: relative;
+  margin-left: 2.4rem;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.timeline-card::before {
+  content: '';
+  position: absolute;
+  top: 1.8rem;
+  left: -2rem;
+  width: 1.125rem;
+  height: 1.125rem;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  box-shadow: 0 0 1.5rem rgba(255, 122, 89, 0.2);
+}
+
+.timeline-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.education-card strong {
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.contact-copy,
+.contact-form {
+  padding: 2.2rem;
+  height: 100%;
+}
+
+.contact-form,
+.admin-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-form label,
+.admin-form label {
+  display: grid;
+  gap: 0.55rem;
+  color: var(--text-secondary);
+}
+
+.contact-form input,
+.contact-form textarea,
+.admin-form input,
+.admin-form textarea {
+  width: 100%;
+  padding: 1rem 1.1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--panel-border);
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--text-primary);
+  resize: vertical;
+}
+
+.contact-balanced {
+  align-items: stretch;
+}
+
+.contact-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.3rem;
+}
+
+.contact-copy-top p {
+  margin: 0.5rem 0 0;
+}
+
+.contact-copy-top h3 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  line-height: 1.2;
+}
+
+.contact-cards {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.contact-info-card {
+  padding: 1rem 1.1rem;
+  border-radius: 1.125rem;
+  background: rgba(255, 250, 242, 0.84);
+  border: 1px solid var(--panel-border);
+}
+
+.contact-info-card small {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--text-secondary);
+}
+
+.contact-info-card a,
+.contact-info-card span {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.compact-project-card .project-copy-top p {
+  margin-bottom: 0;
+}
+
+.project-carousel {
+  position: relative;
+  padding: 0.5rem 0;
+}
+
+.project-carousel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.carousel-indicator {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  color: var(--text-secondary);
+}
+
+.carousel-indicator span {
+  color: var(--text-primary);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.carousel-controls {
+  display: flex;
+  gap: 0.7rem;
+}
+
+.carousel-arrow {
+  width: 2.875rem;
+  height: 2.875rem;
+  border-radius: 50%;
+  border: 1px solid var(--panel-border);
+  background: rgba(255, 250, 242, 0.86);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.carousel-arrow:hover {
+  transform: translateY(-0.125rem);
+  background: rgba(255, 250, 242, 1);
+}
+
+.project-carousel-viewport {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.project-carousel-viewport.cards-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.project-carousel-viewport.cards-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-carousel-viewport.cards-1 {
+  grid-template-columns: 1fr;
+}
+
+.carousel-card {
+  grid-column: auto;
+  width: 100%;
+  min-width: 0;
+}
+
+.not-found-shell,
+.admin-auth-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+
+.not-found-card,
+.admin-auth-card {
+  width: min(40rem, 100%);
+  padding: 2rem;
+}
+
+@media (max-width: 64rem) {
+  .hero-content,
+  .about-grid,
+  .contact-grid,
+  .project-detail-hero,
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card,
+  .skill-card,
+  .education-card,
+  .achievement-card {
+    grid-column: span 12;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 48rem) {
+  .section-block,
+  .inner-hero {
+    padding: 5.25rem 0;
+  }
+
+  .hero-section {
+    padding-top: 2rem;
+    padding-bottom: 1.75rem;
+  }
+
+  .hero-content,
+  .about-grid,
+  .contact-grid {
+    gap: 1.25rem;
+  }
+
+  .hero-name {
+    font-size: clamp(3rem, 11vw, 4.4rem);
+    margin: 0.8rem 0 0.55rem;
+  }
+
+  .hero-rotator {
+    font-size: 1.05rem;
+    min-height: 1.8rem;
+  }
+
+  .hero-description {
+    max-width: 100%;
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  .hero-cta-row {
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+  }
+
+  .hero-panel {
+    min-height: auto;
+    padding: 1.7rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card,
+  .education-card,
+  .achievement-card {
+    padding: 1.45rem;
+  }
+
+  .timeline-card {
+    padding: 1.45rem;
+  }
+
+  .timeline-card {
+    margin-left: 1.8rem;
+  }
+
+  .project-carousel-header {
+    margin-bottom: 1.1rem;
+  }
+
+  .carousel-indicator span {
+    font-size: 1rem;
+  }
+
+  .carousel-arrow {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+
+  .project-carousel-viewport {
+    gap: 1rem;
+  }
+
+  .contact-copy,
+  .contact-form {
+    padding: 1.7rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .hero-name {
+    font-size: clamp(1.7rem, 10vw, 2.35rem);
+    margin: 0.45rem 0 0.3rem;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding-top: 1.15rem;
+    padding-bottom: 1.35rem;
+  }
+
+  .hero-rotator {
+    font-size: 0.72rem;
+    min-height: 0.9rem;
+  }
+
+  .hero-description {
+    font-size: 0.72rem;
+    line-height: 1.45;
+    margin-top: 0.55rem;
+  }
+
+  .hero-cta-row,
+  .project-actions {
+    gap: 0.55rem;
+  }
+
+  .hero-card.status-pill,
+  .status-pill {
+    display: none;
+  }
+
+  .hero-cta-row {
+    margin-top: 1.15rem;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  .hero-cta-row .primary-button,
+  .hero-cta-row .secondary-button {
+    width: 100%;
+    min-width: 0;
+    padding: 0.46rem 0.25rem;
+    font-size: 0.58rem;
+    gap: 0.1rem;
+    line-height: 1.15;
+  }
+
+  .contact-copy,
+  .contact-form,
+  .story-panel,
+  .hero-panel {
+    padding: 1.1rem;
+  }
+
+  .status-pill {
+    padding: 0.55rem 0.7rem;
+    font-size: 0.72rem;
+  }
+
+  .hero-panel-intro h3,
+  .contact-copy-top h3 {
+    font-size: 0.92rem;
+    line-height: 1.28;
+  }
+
+  .hero-panel-intro p,
+  .contact-copy-top p {
+    font-size: 0.72rem;
+    line-height: 1.58;
+  }
+
+  .hero-panel-list {
+    gap: 0.85rem;
+  }
+
+  .hero-panel-item {
+    padding: 0.65rem 0.7rem;
+  }
+
+  .project-carousel-header {
+    align-items: center;
+    margin-bottom: 0.95rem;
+  }
+
+  .carousel-controls {
+    gap: 0.35rem;
+  }
+
+  .carousel-arrow {
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+
+  .carousel-card {
+    border-radius: 1rem;
+    min-width: 0;
+  }
+
+  .contact-cards {
+    gap: 0.7rem;
+  }
+
+  .contact-info-card {
+    padding: 0.75rem 0.85rem;
+  }
+
+  .hero-content,
+  .about-grid,
+  .contact-grid,
+  .project-carousel-viewport,
+  .skills-grid,
+  .education-grid,
+  .achievement-grid {
+    gap: 1.05rem;
+  }
+
+  .skill-card,
+  .education-card,
+  .achievement-card,
+  .timeline-card,
+  .stat-card {
+    padding: 1.05rem;
+  }
+
+  .timeline-card {
+    margin-left: 1rem;
+  }
+
+  .timeline-card::before {
+    left: -1.1rem;
+    top: 1rem;
+    width: 0.7rem;
+    height: 0.7rem;
+  }
+
+  .timeline::before {
+    left: 0.5rem;
+  }
+
+  .project-visual.small img {
+    aspect-ratio: 16 / 8.8;
+  }
+
+  .project-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .project-actions .primary-button,
+  .project-actions .secondary-button {
+    width: 100%;
+  }
+
+  .carousel-indicator span {
+    font-size: 0.78rem;
+  }
+
+  .carousel-indicator small {
+    font-size: 0.62rem;
+  }
+
+  .contact-info-card a,
+  .contact-info-card span,
+  .contact-info-card small {
+    font-size: 0.72rem;
+  }
+
+  .stats-grid {
+    gap: 0.65rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stat-card {
+    min-height: 6rem;
+  }
+
+  .stat-card strong {
+    font-size: 1.3rem;
+  }
+
+  .stat-card p {
+    font-size: 0.64rem;
+    line-height: 1.5;
+    margin-top: 0.25rem;
+  }
+
+  .section-block {
+    padding-top: 4.75rem;
+    padding-bottom: 4.75rem;
+  }
+}
+
+@media (min-width: 90rem) {
+  .hero-section {
+    min-height: calc(100vh - 5rem);
+  }
+
+  .hero-content,
+  .about-grid,
+  .contact-grid {
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 160rem) {
+  .hero-name {
+    font-size: clamp(5rem, 5vw, 7rem);
+  }
+
+  .hero-description {
+    max-width: 42rem;
+    font-size: 1.125rem;
+  }
+}
+
+@keyframes blink-caret {
+  0%,
+  49% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+  }
+}

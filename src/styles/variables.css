@@ -1,0 +1,38 @@
+:root {
+  --bg-primary: #f7f1e7;
+  --bg-secondary: #fffaf2;
+  --panel-bg: rgba(255, 250, 242, 0.88);
+  --panel-border: rgba(31, 42, 68, 0.1);
+  --text-primary: #1a2232;
+  --text-secondary: #6a7282;
+  --accent-primary: #ff7a59;
+  --accent-secondary: #4f46e5;
+  --accent-tertiary: #22c55e;
+  --danger: #dc4d73;
+  --shadow-xl: 0 1.5rem 4.375rem rgba(26, 34, 50, 0.1);
+  --container-width: min(73.75rem, calc(100% - 2rem));
+  --radius-lg: 1.75rem;
+  --radius-md: 1.25rem;
+  --radius-sm: 0.875rem;
+}
+
+@media (min-width: 90rem) {
+  :root {
+    --container-width: min(82rem, calc(100% - 4rem));
+  }
+}
+
+@media (min-width: 160rem) {
+  :root {
+    --container-width: min(96rem, calc(100% - 6rem));
+  }
+}
+
+@media (max-width: 26.5625rem) {
+  :root {
+    --container-width: calc(100% - 0.75rem);
+    --radius-lg: 1.1rem;
+    --radius-md: 0.9rem;
+    --radius-sm: 0.75rem;
+  }
+}
