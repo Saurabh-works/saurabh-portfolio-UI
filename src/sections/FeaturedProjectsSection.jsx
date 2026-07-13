@@ -100,7 +100,7 @@ function FeaturedProjectsSection() {
                 <FiChevronRight />
               </button>
             </div>
-          </div>
+          </div> 
 
           <div className={`project-carousel-viewport cards-${cardsPerView}`}>
             <AnimatePresence mode="popLayout" initial={false}>
